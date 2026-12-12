@@ -51,10 +51,10 @@ python -m unittest test_weather_app.py -v
 
 ## Screenshots
 
-<p align="left">
-  <img src="screenshot/Delhi.png" alt="Delhi Weather" width="260" />
-  <img src="screenshot/Dubai.png" alt="Dubai Weather" width="260" />
-  <img src="screenshot/Kolkata.png" alt="Kolkata Weather" width="260" />
-  <img src="screenshot/mumbai.png" alt="Mumbai Weather" width="260" />
-  <img src="screenshot/Thane.png" alt="Thane Weather" width="260" />
-</p>
+| Delhi | Dubai | Kolkata |
+| :---: | :---: | :---: |
+| <img src="screenshot/Delhi.png" alt="Delhi Weather" width="260" /> | <img src="screenshot/Dubai.png" alt="Dubai Weather" width="260" /> | <img src="screenshot/Kolkata.png" alt="Kolkata Weather" width="260" /> |
+
+| Mumbai | Thane |
+| :---: | :---: |
+| <img src="screenshot/mumbai.png" alt="Mumbai Weather" width="260" /> | <img src="screenshot/Thane.png" alt="Thane Weather" width="260" /> |
